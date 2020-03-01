@@ -1,4 +1,4 @@
-_**Narrative Structure**_
+## _**Narrative Structure**_
 
 The plot of the game is that King Scorch cursed the brothers Nick and Tom by turning them into snowmen, and he also captured the princess twins, Teri and Tina.
 The brothers may pass all the levels in order to defeat him and rescue the princesses.
