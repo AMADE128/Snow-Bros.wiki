@@ -1,5 +1,3 @@
-# **UI**
-
  ## **Game Workflow**
 
 ### **Start and Main title**
