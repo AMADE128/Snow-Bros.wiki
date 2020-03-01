@@ -1,10 +1,10 @@
-# Page Content
+## Page Content
 1. [Genre](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#genre)
 2. [Similar games](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#similar-games)
 3. [Technical profile](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#technical-profile)
 4. [History of the game](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#history-of-the-game)
 
-# Genre
+## Genre
 
 Snow bros is a platformer-arcade game, genre which was highly popularized during the 80s and 90s era due to the arcade machines hype. Later on, these games would make their way into the home consoles such as NES or Megadrive, which ended up replacing the arcade machines because of the commodity of playing in home that they offered.
 
@@ -12,7 +12,7 @@ This genre is characterized by having stable rooms (they are not scrollable) fil
 
 Games as Snow Bros inspired other game-developing companies to create their own platformers and, thanks to that, the genre has become one of the most important ones on the game industry.
 
-# Similar Games
+## Similar Games
 
 ### **Bubble bobble**
 
@@ -58,7 +58,7 @@ Another game produced by Universal Entertainment Corporation on 1983 with the ex
 
 *Mr. Do's castle image*
 
-# Technical Profile
+## Technical Profile
 
 Snow bros has been released on various platforms but, out of all of them, the original arcade version has always been the most popular one. Aside from that, it has also been one of the most technically limited due to the technology used on the arcade machines.
 
@@ -104,7 +104,7 @@ PCB stands for Printed Circuit Board
 
 *Cabinet*
 
-# History of the Game
+## History of the Game
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/yNhtbGV/120px-Toaplan-logo-svg.png" alt="120px-Toaplan-logo-svg" border="0" width = "300" heigth = "300"/></a>
 
