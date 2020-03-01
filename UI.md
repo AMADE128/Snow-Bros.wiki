@@ -8,183 +8,20 @@ The first thing you can see when starting the game it's a short cinematic where 
 
 <a href="https://ibb.co/VNvWS9s"><img src="https://i.ibb.co/cvNcF3j/main-title.jpg" alt="main-title" border="0" width="480" heigth="1000"></a>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 If the player doesn’t insert a coin, it can be seen a cinematic were the game explains it´s rules, what power ups you can find and what they do.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/MNpkwWk/Tuto.png" alt="Tuto" border="0" width="480" heigth="1000"></a>
 
 
 After the tutorial two gameplay videos might show, a battle against the first boss of the game or a normal level, those videos are useful to see how the game and gameplay really works. During the duration of the videos a message will be twinkling on the middle of the screen telling the player to enter a coin.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/pbTgShk/cinematics.png" alt="cinematics" border="0" width="480" heigth="1000"></a>
 
 At the end of the gameplay videos the game shows the high scores for a brief time, then the title screen again and repeats the cycle until a coin is inserted in the arcade.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/4f6LKZm/score.png" alt="score" border="0"  width="480" heigth="500"></a>
 
 When a player puts a coin the credit counter goes up by 1 and if the player 1 button is pressed the game starts, if there are at least two credits the game lets you play with the second player also, and instead of the “please insert coin” text on the gameplay videos appears the text “push 1p or 2p to play”
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -194,42 +31,7 @@ Between levels there is a short animation where the character flies up to the ne
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Every teen floors there’s a boss, once it is defeated the next screen appears and the player gets teleported to the next stage.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -237,91 +39,13 @@ If the player loses all his life's, the game over screen will we shown, where so
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 After defeating the final boss, a video its shown with the snow brothers and the princess celebrating the victory as the sun goes up and turns into the logo we have seen at the title screen, and the message “Thank you: game end” and let’s the player put tree to save your score and maybe get appear in the high score list.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
 Finally the game over screen appears for a short amount of time and then the high scores list, after that the game returns to the main title. 
 
 **Heads Up Display Analysis**
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -335,14 +59,3 @@ Black Color: Special letters “SNOW”, that give extra lives if the player col
 UI Display
 
 <a href="https://ibb.co/KjPY636"><img src="https://i.ibb.co/XZQ9XvX/Ui.jpg" alt="Ui" border="0" /></a>
-
-
-
-
-
-
-
-
-
-
-
