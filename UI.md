@@ -1,6 +1,6 @@
-**UI**
+# **UI**
 
-**Game Workflow**
+ ## **Game Workflow**
 
 **Start and Main title**
 
