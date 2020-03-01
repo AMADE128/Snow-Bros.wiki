@@ -23,31 +23,31 @@ At the end of the gameplay videos the game shows the high scores for a brief tim
 
 When a player puts a coin the credit counter goes up by 1 and if the player 1 button is pressed the game starts, if there are at least two credits the game lets you play with the second player also, and instead of the “please insert coin” text on the gameplay videos appears the text “push 1p or 2p to play”
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/FHY0TSy/cinematic2.png" alt="cinematic2" border="0" width="480" heigth="500"></a>
 
 **In Game**
 
 Between levels there is a short animation where the character flies up to the next floor, and when he gets there the enemies spawn falling from above.
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vQfk9Qb/fly.png" alt="fly" border="0" width="480" heigth="500"></a>
 
 Every teen floors there’s a boss, once it is defeated the next screen appears and the player gets teleported to the next stage.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NTGW6Zn/stages.png" alt="stages" border="0" width="480" heigth="500"></a>
 
+If the player loses all his life's, the game over screen will we shown, where some enemies appear, some seconds later the continue screen fades in and countdown gives the players nine seconds to press the start button to use a credit to keep playing. If they don't continue the high scores appear.
 
-If the player loses all his lifes, the game over screen will be shown, where some enemies appear, some seconds later the continue screen fades in and countdown gives the players nine seconds to press the start button to use a credit to keep playing. If they don't continue the high scores appear.
-
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/RH7hDfr/gameoverdes.png" alt="gameoverdes" border="0"  width="480" heigth="1000"></a>
 
 After defeating the final boss, a video its shown with the snow brothers and the princess celebrating the victory as the sun goes up and turns into the logo we have seen at the title screen, and the message “Thank you: game end” and let’s the player put tree to save your score and maybe get appear in the high score list.
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/pJZv1XB/end.png" alt="end" border="0" width="480" heigth="500"></a>
 
 Finally the game over screen appears for a short amount of time and then the high scores list, after that the game returns to the main title. 
 
 **Heads Up Display Analysis**
 
-
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/QdT5Mw9/hud.png" alt="hud" border="0" width="480" heigth="500"></a>
 
 Blue Color: Player 1 score.
 Red Color: Player 2 score (or the “insert coin” text if there are no credits left/ the “push button” if there are credits available).
@@ -58,4 +58,5 @@ Black Color: Special letters “SNOW”, that give extra lives if the player col
 
 UI Display
 
-<a href="https://ibb.co/KjPY636"><img src="https://i.ibb.co/XZQ9XvX/Ui.jpg" alt="Ui" border="0" /></a>
+<a href="https://ibb.co/KjPY636"><img src="https://i.ibb.co/XZQ9XvX/Ui.jpg" alt="Ui" border="0" width="1000" heigth="1000"></a>
+
