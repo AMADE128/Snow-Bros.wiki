@@ -1,4 +1,5 @@
 # Page Content
+1. [Genre](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#genre)
 
 # Genre
 
