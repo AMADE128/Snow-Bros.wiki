@@ -20,5 +20,32 @@ _Snow Bros covers_
 
 _Old Instruction sheet_
 
+## Sprites
+We extract the entire tileset from the Mame emulator, and then piece by piece with the Tiled program.
+
+[Click here to see all the sprites](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Sprites)
 
 ## Level Art
+The aesthetics of the levels change every ten:
+
+**1-10**: at these levels the bottom is full of beams. Therefore, you are in a modern urbanization.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XtVG3SP/Snowbros.jpg" alt="Snowbros" border="0" /></a>
+
+**11-20**: these levels are much more colorful. The aesthetic seems to be from India, with many patterns of different shapes and colors.
+
+<a href="https://ibb.co/PzHVgCz"><img src="https://i.ibb.co/4gr0pNg/snow-brothers-09.png" alt="snow-brothers-09" border="0" width="400" heigth="800"></a>
+
+**21-30**: Here you are inside an industrial zone, a factory with chains and tubes with eyes on the sides.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/r2PWt1C/snow-bros-sumo-bills1.png" alt="snow-bros-sumo-bills1" border="0" width="400" heigth="800"></a>
+
+**31- 40**: During these levels you are located in an elevated area, you walk through the corridors and towers of a huge stone castle.
+
+<a href="https://ibb.co/3WSYq0B"><img src="https://i.ibb.co/QnYjR6r/maxresdefault.jpg" alt="maxresdefault" border="0" width="400" heigth="800"></a>
+
+**41-50**: Finally, you enter a snowy and dark cave.
+
+<a href="https://ibb.co/JpRzdjm"><img src="https://i.ibb.co/T0BHTMY/maxresdefault-1.jpg" alt="maxresdefault-1" border="0" width="400" heigth="800"></a>
+
+[Click here to see all the levels](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Sprites/Maps)
