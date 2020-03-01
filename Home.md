@@ -10,8 +10,6 @@
 
 *Snow Bros logo*
 
-
-
 Snow Bros is a platformer game developed by Toaplan in 1990 originally made for arcade machines but later on, ported to different platforms such as Game Boy or Mega Drive.
 
 The game can be played by one or two players, who take control of the main characters: Nick & Tom that happen to be brothers. Their main objective is to defeat King Scrotch, who turned them into snowmen and captured two princesses, Teri and Tina. In order to do that, they will have to beat 50 different levels with a total of 5 bosses by turning their enemies into snowballs and crashing them.
@@ -19,3 +17,29 @@ The game can be played by one or two players, who take control of the main chara
 <a href="https://ibb.co/NKMzyjh"><img src="https://i.ibb.co/Zx0CM8s/noticias2010-5036504.jpg" alt="noticias2010-5036504" border="0" width="270" height="270"/></a> <a href="https://ibb.co/bXQz3Fs"><img src="https://i.ibb.co/YhPpWXc/snow-bros-3-2.png" alt="snow-bros-3-2" border="0" width="270" height="270" /></a>
 
 *Snow Bros gameplay*
+
+# **Team Members**
+
+**Pol Vazquez**
+
+* Main role: Art
+* Side role: Management
+* **AMADE128** (https://github.com/AMADE128)
+
+**Denis Deconinck**
+
+* Main role: Code
+* Side role: Management
+* **Denisdrk6** (https://github.com/Denisdrk6)
+
+**Marc Ruiz**
+
+* Main role: design
+* Side role: Q&A
+* **Marckitus** (https://github.com/Marckitus)
+
+**Himar Bravo**
+
+* Main role: Code
+* Side role: Art
+* **himar33** (https://github.com/himar33)
