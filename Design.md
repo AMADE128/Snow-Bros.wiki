@@ -1,4 +1,4 @@
-# **Page Contents**
+# **Page Content**
 
 1. [Narrative Structure](https://github.com/AMADE128/Projecte-I/wiki/Design#narrative-structure)
 2. [Level Analysis](https://github.com/AMADE128/Projecte-I/wiki/Design#level-analysis)
