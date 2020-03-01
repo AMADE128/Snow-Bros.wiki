@@ -30,13 +30,7 @@ Potions are dropped by enemies when they die, the type of potion is random, alth
 Also, the enemies can drop food, which is worth score. Obviously, there are many ways to get score (killing enemies, picking power-ups, making combos...)
 Here’s a table with the events and the scores:
 
-Hitting a basic on an enemy: 10 pts.
-Killing an enemy / Killing an enemy (with green potion effect):500 pts. / 8.000 pts.
-Killing enemies in a row: 500 pts. x2 (x2 each additional enemy)*, max 8000 per kill
-Norimaki 100 pts. Temaki 200 pts. Tamago 300 pts. Tako 400 pts. Ika 600 pts. Maguro: 800 pts. Ebi: 1.000 pts.
-Ikura: 1.200 pts. Toro: 1.500 pts. Uni: 2.000 pts.
-Ticket: 10.000 pts.
-Potion: 1.000 pts.
+![](https://ibb.co/ZShSXGq)
 
 *If before hitting an enemy with an snowball, the snowball bounces in a wall the score will be like a full combo (8000 pts. per kill).
 
