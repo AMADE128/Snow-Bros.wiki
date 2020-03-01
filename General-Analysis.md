@@ -14,3 +14,5 @@ Games as Snow Bros inspired other game-developing companies to create their own 
 
 Game launched on 1986 and developed mainly by the japanese company ‘Tito Corporation’, belonging to the Square Enix group, was one of the most iconic arcade games of the 80s, countin with a large number of sequels due to its huge success.
 The game itself consists of a dragon that traps the enemies into bubbles on a platformer environment, which its purpose is to make the gameplay more challenging. This is a very similar concept to the Snow Bros game, which would be released later.
+
+<a href="https://ibb.co/drqqFBM"><img src="https://i.ibb.co/47GGzWt/bubble-bobble.png" alt="bubble-bobble" border="0" width"250" heigth "250"></a>
