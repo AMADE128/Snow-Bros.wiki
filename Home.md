@@ -4,11 +4,15 @@
 
 *Aprending Team logo*
 
+<br />
+
 # **Snow Bros**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="530" height="300"/></a>
 
 *Snow Bros logo*
+
+<br />
 
 Snow Bros is a platformer game developed by Toaplan in 1990 originally made for arcade machines but later on, ported to different platforms such as Game Boy or Mega Drive.
 
