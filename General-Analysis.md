@@ -25,3 +25,13 @@ After the big success of donkey kong this sequel brings us a new character: Donk
 
 In this platformer, as usual you have to avoid some enemies but to do so you have to move horizontally, which is not very common on an genre like this. You also have to collect some fruits in order to get more points, a common characteristic on this type of games. To sum up, this game resembles Snow Bros in its general concept: climb up, defeat a boss and save someone.
 
+<a href="https://ibb.co/VVSmQZC"><img src="https://i.ibb.co/Jn7Qy4p/1812-18-DONKEY-KONG-JR.jpg" alt="1812-18-DONKEY-KONG-JR" border="0" width = "300" heigth = "300"></a>
+
+*Donkey kong junior image*
+
+### **Space panic**
+
+Game produced by Universal Entertainment Corporation in 1980 which consisted on trapping the enemies (aliens) by breaking the ground so that you could kill them. The goal of the game was to kill all the aliens on a stage to advance to the next level, and that’s exactly how Snow Bros works.
+
+<a href="https://ibb.co/0BdsQpt"><img src="https://i.ibb.co/dbzm7sg/retro-review-de-space-panic-3254788428.jpg" alt="retro-review-de-space-panic-3254788428" border="0" width = "200" heigth = "400"></a>
+<a href="https://ibb.co/X7Pzrfn"><img src="https://i.ibb.co/JvTzwWY/space-panic-scr-7.png" alt="space-panic-scr-7" border="0"></a>
