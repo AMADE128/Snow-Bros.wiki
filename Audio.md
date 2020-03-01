@@ -24,6 +24,8 @@
  - Final Cutscene
  #047 Yoh<br />
 
+[Cilck here to see the files](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Audio/Music)
+
 **SFX**
 
 
@@ -47,3 +49,5 @@
 - Player attack: #028 <br />
 - Level transition: #029 <br />
 - Player jump: #031 <br />
+
+[Cilck here to see the files](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Audio/SFX)
