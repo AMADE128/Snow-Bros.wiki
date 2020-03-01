@@ -10,9 +10,18 @@ Games as Snow Bros inspired other game-developing companies to create their own 
 
 # Similar Games
 
-**Bubble bobble**
+### **Bubble bobble**
 
 Game launched on 1986 and developed mainly by the japanese company ‘Tito Corporation’, belonging to the Square Enix group, was one of the most iconic arcade games of the 80s, countin with a large number of sequels due to its huge success.
 The game itself consists of a dragon that traps the enemies into bubbles on a platformer environment, which its purpose is to make the gameplay more challenging. This is a very similar concept to the Snow Bros game, which would be released later.
 
-<a href="https://ibb.co/drqqFBM"><img src="https://i.ibb.co/47GGzWt/bubble-bobble.png" alt="bubble-bobble" border="0" width"250" heigth "250"></a>
+<a href="https://ibb.co/drqqFBM"><img src="https://i.ibb.co/47GGzWt/bubble-bobble.png" alt="bubble-bobble" border="0" width="280" heigth="280"></a>
+
+*Bubble Bobble image*
+
+### **Donkey kong junior**
+
+After the big success of donkey kong this sequel brings us a new character: Donkey Kong Junior. In this game, he has to save his father from Mario, who has locked him up in a cage.
+
+In this platformer, as usual you have to avoid some enemies but to do so you have to move horizontally, which is not very common on an genre like this. You also have to collect some fruits in order to get more points, a common characteristic on this type of games. To sum up, this game resembles Snow Bros in its general concept: climb up, defeat a boss and save someone.
+
