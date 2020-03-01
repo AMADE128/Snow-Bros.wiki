@@ -35,7 +35,7 @@ Every teen floors there’s a boss, once it is defeated the next screen appears 
 
 
 
-If the player loses all his life's, the game over screen will we shown, where some enemies appear, some seconds later the continue screen fades in and countdown gives the players nine seconds to press the start button to use a credit to keep playing. If they don't continue the high scores appear.
+If the player loses all his lifes, the game over screen will be shown, where some enemies appear, some seconds later the continue screen fades in and countdown gives the players nine seconds to press the start button to use a credit to keep playing. If they don't continue the high scores appear.
 
 
 
