@@ -56,7 +56,7 @@ White Color: Lives remaining before the continue screen.
 Yellow Color: The points the player gets when defeating enemies or picking items.
 Black Color: Special letters “SNOW”, that give extra lives if the player collects four of them.
 
-UI Display
+**UI Display**
 
 <a href="https://ibb.co/KjPY636"><img src="https://i.ibb.co/XZQ9XvX/Ui.jpg" alt="Ui" border="0" width="1000" heigth="1000"></a>
 
