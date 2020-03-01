@@ -7,7 +7,7 @@ In the one-player version, one of the brothers is the kidnapped, while the other
 
 In the Mega Drive versions, the 20 extra levels makes the controls switch from the brothers to the two princess (in this version called Puripuri and Puchipuchi) after the brothers get kidnapped by a new adversary.
 
-In the ending, after the brothers slay the boss, the 2 princess are rescued.
+In the ending, after the brothers slay the boss, the 2 princess are rescued by the brothers.
 
 ## _**Level Analysis**_
 
