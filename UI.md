@@ -1,6 +1,16 @@
- ## **Game Workflow**
+#Page Contents
 
-### **Start and Main title**
+1. [Game Workflow](https://github.com/AMADE128/Projecte-I/wiki/UI#game-workflow)
+
+    1.1 [Start and Main Title](https://github.com/AMADE128/Projecte-I/wiki/UI#start-and-main-title)
+
+    1.2 [In Game](https://github.com/AMADE128/Projecte-I/wiki/UI#in-game)
+2. [Heads Up Analysis](https://github.com/AMADE128/Projecte-I/wiki/UI#heads-up-display-analysis)
+3. [UI Display](https://github.com/AMADE128/Projecte-I/wiki/UI#ui-display)
+ 
+## **Game Workflow**
+
+### **Start and Main Title**
 
 The first thing you can see when starting the game it's a short cinematic where the title of the game appearing as the snow bros main characters cross the screen on top of two snowballs, after that a golden medal with the face of one of the snow bros fades in. The title screen show us the player 1 and player 2 last scores and the high score record between those, it also appears Toaplan logo and copyright text and how many credits you have put.
 
