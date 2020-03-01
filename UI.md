@@ -2,7 +2,7 @@
 
  ## **Game Workflow**
 
-**Start and Main title**
+### **Start and Main title**
 
 The first thing you can see when starting the game it's a short cinematic where the title of the game appearing as the snow bros main characters cross the screen on top of two snowballs, after that a golden medal with the face of one of the snow bros fades in. The title screen show us the player 1 and player 2 last scores and the high score record between those, it also appears Toaplan logo and copyright text and how many credits you have put.
 
@@ -25,7 +25,7 @@ When a player puts a coin the credit counter goes up by 1 and if the player 1 bu
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/FHY0TSy/cinematic2.png" alt="cinematic2" border="0" width="480" heigth="500"></a>
 
-**In Game**
+### **In Game**
 
 Between levels there is a short animation where the character flies up to the next floor, and when he gets there the enemies spawn falling from above.
 
@@ -45,7 +45,7 @@ After defeating the final boss, a video its shown with the snow brothers and the
 
 Finally the game over screen appears for a short amount of time and then the high scores list, after that the game returns to the main title. 
 
-**Heads Up Display Analysis**
+## **Heads Up Display Analysis**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QdT5Mw9/hud.png" alt="hud" border="0" width="480" heigth="500"></a>
 
@@ -56,7 +56,7 @@ White Color: Lives remaining before the continue screen.
 Yellow Color: The points the player gets when defeating enemies or picking items.
 Black Color: Special letters “SNOW”, that give extra lives if the player collects four of them.
 
-**UI Display**
+## **UI Display**
 
 <a href="https://ibb.co/KjPY636"><img src="https://i.ibb.co/XZQ9XvX/Ui.jpg" alt="Ui" border="0" width="1000" heigth="1000"></a>
 
