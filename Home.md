@@ -6,7 +6,7 @@
 
 # **Snow Bros**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="500" height="300"/></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="530" height="300"/></a>
 
 *Snow Bros logo*
 
