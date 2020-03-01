@@ -1,4 +1,4 @@
-# Page Contents
+# Page Content
 
 1. [Game Workflow](https://github.com/AMADE128/Projecte-I/wiki/UI#game-workflow)
 
