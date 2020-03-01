@@ -110,6 +110,8 @@ PCB stands for Printed Circuit Board
 
 *Toaplan logo*
 
+<br />
+
 Snow bros is a game published in 1990 for the arcade platform and manufactured by Toaplan. The music was composed by Osamu Ōta.
 
 In the original game, you have to beat 50 levels in order to save two princesses. On each level you will have to beat different enemies by turning them into snowballs. On top of that, each 10 levels a boss will appear with a special attack pattern that you will have to learn in order to defeat it.
