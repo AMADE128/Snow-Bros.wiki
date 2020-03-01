@@ -46,7 +46,7 @@ The game can be played by one or two players, who take control of the main chara
 
 # Index
 
-1. 
+1. [**General Analysis**](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis)
 2. 
 3. 
 4. 
