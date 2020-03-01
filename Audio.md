@@ -1,5 +1,5 @@
-**AUDIO**<br /><br />
-**Music**
+# **AUDIO**<br /><br />
+## **Music**
 
 - Starting a game
   #032 Start <br />
@@ -26,7 +26,7 @@
 
 [Cilck here to see the files](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Audio/Music)
 
-**SFX**
+## **SFX**
 
 
 - Insert coin: #001 <br />
