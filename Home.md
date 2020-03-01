@@ -52,3 +52,4 @@ The game can be played by one or two players, who take control of the main chara
 4. 
 5. [**Art**](https://github.com/AMADE128/Projecte-I/wiki/Art)
 6. 
+
