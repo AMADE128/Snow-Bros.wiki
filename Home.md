@@ -6,7 +6,7 @@
 
 <br />
 
-# **Snow Bros**
+## **Snow Bros**
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="530" height="300"/></a>
 
@@ -24,7 +24,7 @@ The game can be played by one or two players, who take control of the main chara
 
 *Snow Bros gameplay*
 
-# **Team Members**
+## **Team Members**
 
 **Pol Vazquez**
 
@@ -50,7 +50,7 @@ The game can be played by one or two players, who take control of the main chara
 * Side role: Art
 * **himar33** (https://github.com/himar33)
 
-# Index
+## Index
 
 1. [**General Analysis**](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis)
 2. [**Design**](https://github.com/AMADE128/Projecte-I/wiki/Design)
