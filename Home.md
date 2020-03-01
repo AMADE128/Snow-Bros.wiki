@@ -51,5 +51,5 @@ The game can be played by one or two players, who take control of the main chara
 3. [**UI**](https://github.com/AMADE128/Projecte-I/wiki/UI)
 4. [**Audio**](https://github.com/AMADE128/Projecte-I/wiki/Audio)
 5. [**Art**](https://github.com/AMADE128/Projecte-I/wiki/Art)
-6. 
+6. [**External Links**](https://github.com/AMADE128/Projecte-I/wiki/External-links)
 
