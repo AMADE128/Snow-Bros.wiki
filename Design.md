@@ -59,7 +59,7 @@ Flying pumpkin: Appears when it takes a long time to finish a level. It is indes
 
 ### _**Bosses**_
 
-Every tenth level there’s a bos,, making a total of 5:
+Every tenth level there’s a boss, making it a total of 5:
 
 Level 10: This type of blue gremlin is the easiest one of the bosses. He’s always in the right part of the screen, jumping from the floor from one platform, throwing balls towards us, when they hit the screen, a mini-version of the boss will run towards us. We can turn them into snowballs and send them back to the boss. The boss last 6 snowballs.
 
