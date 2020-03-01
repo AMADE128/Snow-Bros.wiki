@@ -43,3 +43,12 @@ The game can be played by one or two players, who take control of the main chara
 * Main role: Code
 * Side role: Art
 * **himar33** (https://github.com/himar33)
+
+# Index
+
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
