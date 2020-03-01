@@ -30,7 +30,7 @@ Potions are dropped by enemies when they die, the type of potion is random, alth
 Also, the enemies can drop food, which is worth score. Obviously, there are many ways to get score (killing enemies, picking power-ups, making combos...)
 Here’s a table with the events and the scores:
 
-![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/sCFCRb8/Captura.png" alt="Captura" border="0"></a>)
+(<a href="https://imgbb.com/"><img src="https://i.ibb.co/sCFCRb8/Captura.png" alt="Captura" border="0"></a>)
 
 *If before hitting an enemy with an snowball, the snowball bounces in a wall the score will be like a full combo (8000 pts. per kill).
 
