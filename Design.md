@@ -82,7 +82,7 @@ In the last levels, we have a new mechanic, with some holes in the floor of the 
 In the PC version, we have 6 buttons in the gameplay: the 4 for the arrow keys for the movement, and the other ones remain for jumping and throwing snow. It can be configured, but the game configures it for the space and the ‘d’ keys.
 Along with that, we have more controls for the menu, options, etc. And as we said before, you can configure the controls as you want, so it won’t be a problem.
 
-##_**Mechanics**_
+## _**Mechanics**_
 
 ### _Player_
 
