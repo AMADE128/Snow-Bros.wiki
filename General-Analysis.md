@@ -1,5 +1,8 @@
 # Page Content
 1. [Genre](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#genre)
+2. [Similar games](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#similar-games)
+3. [Technical profile](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#technical-profile)
+4. [History of the game](https://github.com/AMADE128/Projecte-I/wiki/General-Analysis#history-of-the-game)
 
 # Genre
 
