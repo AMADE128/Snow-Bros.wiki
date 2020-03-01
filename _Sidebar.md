@@ -9,3 +9,5 @@
 5. [Audio](https://github.com/AMADE128/Projecte-I/wiki/Audio)
 
 6. [Art](https://github.com/AMADE128/Projecte-I/wiki/Art)
+
+7. [External Links](https://github.com/AMADE128/Projecte-I/wiki/External-links)
