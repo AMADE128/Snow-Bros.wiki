@@ -1,3 +1,8 @@
+# Page content
+
+1. [Music](https://github.com/AMADE128/Projecte-I/wiki/Audio#music)
+2. [SFX](https://github.com/AMADE128/Projecte-I/wiki/Audio#sfx)
+
 ## **Music**
 
 - Starting a game
