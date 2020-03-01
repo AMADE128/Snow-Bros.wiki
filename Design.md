@@ -1,3 +1,27 @@
+# **Page Contents**
+
+1. [Narrative Structure](https://github.com/AMADE128/Projecte-I/wiki/Design#narrative-structure)
+2. [Level Analysis](https://github.com/AMADE128/Projecte-I/wiki/Design#level-analysis)
+
+    2.1 [Objects](https://github.com/AMADE128/Projecte-I/wiki/Design#objects)
+
+    2.2 [Enemies](https://github.com/AMADE128/Projecte-I/wiki/Design#enemies)
+
+    2.3 [Bosses](https://github.com/AMADE128/Projecte-I/wiki/Design#bosses)
+
+    2.4 [Collision Layout](https://github.com/AMADE128/Projecte-I/wiki/Design#collision-layout)
+
+    2.5 [Controls](https://github.com/AMADE128/Projecte-I/wiki/Design#controls)
+3. [Mechanics](https://github.com/AMADE128/Projecte-I/wiki/Design#mechanics)
+
+    3.1 [Player](https://github.com/AMADE128/Projecte-I/wiki/Design#player)
+
+    3.2 [Non-Player Characters](https://github.com/AMADE128/Projecte-I/wiki/Design#non-player-characters)
+
+    3.3 [Room](https://github.com/AMADE128/Projecte-I/wiki/Design#room)
+
+    3.4 [Score and Healing](https://github.com/AMADE128/Projecte-I/wiki/Design#score-and-healing)
+
 ## **Narrative Structure**
 
 The plot of the game is that King Scorch cursed the brothers Nick and Tom by turning them into snowmen, and he also captured the princess twins, Teri and Tina.
