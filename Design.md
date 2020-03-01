@@ -43,6 +43,7 @@ Potion: 1.000 pts.
 On some screens, when cleaning the level, a special icon appears. when you take it, 4 characters will appear which we can hit. If we manage to snowball 4 of them, you’ll earn an extra life. It is difficult to get all 4 on the same screen, but  they can accumulate for when they come out again.
 
 _**Enemies**_
+
 The enemies appear in crescent order, making the first ones easy to dodge with predictable moves and the lasts ones with less predictable moves and special abilities.
 All the enemies in the game (except the bosses) are described here:
 
@@ -67,9 +68,13 @@ _**Bosses**_
 Every tenth level there’s a bos,, making a total of 5:
 
 Level 10: This type of blue gremlin is the easiest one of the bosses. He’s always in the right part of the screen, jumping from the floor from one platform, throwing balls towards us, when they hit the screen, a mini-version of the boss will run towards us. We can turn them into snowballs and send them back to the boss. The boss last 6 snowballs.
+
 Level 20: This boss is in the middle of the screen, throwing bombs that go freely and, after a few seconds, enters in a fury stage, coming towards us. We can send them back to the boss. This boss last 7 snowballs.
+
 Level 30: The 2 birds fly freely for all the screen, throwing eggs that, when they hit the ground, they turn into chicks that run across the screen. Each one of the bosses need 3 snowballs to be taken  down.
+
 Level 40: This 2 ogres throw fireballs with his own life, chasing us all around the level. Additionally, there will be enemies falling from the top of the screen, making it harder. Each one of them lasts 7 snowballs, a total of 14.
+
 Level 50: In this level we can find 2 heads in each side of the screen, and the 2 princess tied in the top of the screen, where a few spikes are placed. The 2 heads throw bubbles along the screen, which contains power-ups, fireballs, enemies,... When they hit the spikes, they drop what’s inside on the floor. If the bubble is empty, we can be dragged inside and damaging us with the spikes if we don’t get free on time. We have to turn the enemies into snowballs and send them back, lasting 10 hits. The hardest part of this is the reduced space we have, counting that most of the time we’ll have fire on the screen and the spikes descend with the time.
 
 _**Collision Layout**_
