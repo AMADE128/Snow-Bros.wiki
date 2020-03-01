@@ -6,7 +6,7 @@
 
 The first thing you can see when starting the game it's a short cinematic where the title of the game appearing as the snow bros main characters cross the screen on top of two snowballs, after that a golden medal with the face of one of the snow bros fades in. The title screen show us the player 1 and player 2 last scores and the high score record between those, it also appears Toaplan logo and copyright text and how many credits you have put.
 
-<a href="https://ibb.co/VNvWS9s"><img src="https://i.ibb.co/cvNcF3j/main-title.jpg" alt="main-title" border="0" /width="480" heigth="1000"></a>
+<a href="https://ibb.co/VNvWS9s"><img src="https://i.ibb.co/cvNcF3j/main-title.jpg" alt="main-title" border="0" width="480" heigth="1000"></a>
 
 
 
