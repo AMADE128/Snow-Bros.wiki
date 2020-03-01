@@ -1,5 +1,3 @@
-# External Links
-
 ### Welcome Page
 
 https://www.giantbomb.com/snow-bros-nick-tom/3030-19781/ 
