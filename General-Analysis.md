@@ -1,0 +1,16 @@
+# Page Content
+
+# Genre
+
+Snow bros is a platformer-arcade game, genre which was highly popularized during the 80s and 90s era due to the arcade machines hype. Later on, these games would make their way into the home consoles such as NES or Megadrive, which ended up replacing the arcade machines because of the commodity of playing in home that they offered.
+
+This genre is characterized by having stable rooms (they are not scrollable) filled with some enemies and a platform map in which you usually have to go up or down to avoid or attack the different creatures. Moreover, on some games you can even fall of the map through a hole on the ground and reappear on the top of the screen.
+
+Games as Snow Bros inspired other game-developing companies to create their own platformers and, thanks to that, the genre has become one of the most important ones on the game industry.
+
+# Similar Games
+
+**Bubble bobble**
+
+Game launched on 1986 and developed mainly by the japanese company ‘Tito Corporation’, belonging to the Square Enix group, was one of the most iconic arcade games of the 80s, countin with a large number of sequels due to its huge success.
+The game itself consists of a dragon that traps the enemies into bubbles on a platformer environment, which its purpose is to make the gameplay more challenging. This is a very similar concept to the Snow Bros game, which would be released later.
