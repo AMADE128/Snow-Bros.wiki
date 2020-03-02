@@ -6,24 +6,6 @@
 
 <br />
 
-## **Snow Bros**
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="530" height="300"/></a>
-
-*Snow Bros logo*
-
-<br />
-
-Snow Bros is a platformer game developed by Toaplan in 1990 originally made for arcade machines but later on, ported to different platforms such as Game Boy or Mega Drive.
-
-The game can be played by one or two players, who take control of the main characters: Nick & Tom that happen to be brothers. Their main objective is to defeat King Scrotch, who turned them into snowmen and captured two princesses, Teri and Tina. In order to do that, they will have to beat 50 different levels with a total of 5 bosses by turning their enemies into snowballs and crashing them.
-
-<br />
-
-<a href="https://ibb.co/NKMzyjh"><img src="https://i.ibb.co/Zx0CM8s/noticias2010-5036504.jpg" alt="noticias2010-5036504" border="0" width="270" height="270"/></a> <a href="https://imgbb.com/"><img src="https://i.ibb.co/QJm6PGM/snow-bros-boss-4.png" alt="snow-bros-boss-4" border="0" width="270" height="270" /></a>
-
-*Snow Bros gameplay*
-
 ## **Team Members**
 
 **Pol Vazquez**
@@ -49,6 +31,27 @@ The game can be played by one or two players, who take control of the main chara
 * Main role: Code
 * Side role: Art
 * **himar33** (https://github.com/himar33)
+
+<br />
+
+## **Snow Bros**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/LYzz6Z1/snow-broslogo.png" alt="snow-broslogo" border="0" width="530" height="300"/></a>
+
+*Snow Bros logo*
+
+<br />
+
+Snow Bros is a platformer game developed by Toaplan in 1990 originally made for arcade machines but later on, ported to different platforms such as Game Boy or Mega Drive.
+
+The game can be played by one or two players, who take control of the main characters: Nick & Tom that happen to be brothers. Their main objective is to defeat King Scrotch, who turned them into snowmen and captured two princesses, Teri and Tina. In order to do that, they will have to beat 50 different levels with a total of 5 bosses by turning their enemies into snowballs and crashing them.
+
+<br />
+
+<a href="https://ibb.co/NKMzyjh"><img src="https://i.ibb.co/Zx0CM8s/noticias2010-5036504.jpg" alt="noticias2010-5036504" border="0" width="270" height="270"/></a> <a href="https://imgbb.com/"><img src="https://i.ibb.co/QJm6PGM/snow-bros-boss-4.png" alt="snow-bros-boss-4" border="0" width="270" height="270" /></a>
+
+*Snow Bros gameplay*
+
 
 ## Index
 
