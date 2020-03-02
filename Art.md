@@ -41,11 +41,11 @@ We extract the entire tileset from the Mame emulator, and then piece by piece wi
 ## Level Art
 The aesthetics of the levels change every ten:
 
-**1-10**: at these levels the bottom is full of beams. Therefore, you are in a modern urbanization.
+**1-10**: At these levels the bottom is full of beams. Therefore, you are in a modern urbanization.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/XtVG3SP/Snowbros.jpg" alt="Snowbros" border="0" /></a>
 
-**11-20**: these levels are much more colorful. The aesthetic seems to be from India, with many patterns of different shapes and colors.
+**11-20**: These levels are much more colorful. The aesthetic seems to be from India, with many patterns of different shapes and colors.
 
 <a href="https://ibb.co/PzHVgCz"><img src="https://i.ibb.co/4gr0pNg/snow-brothers-09.png" alt="snow-brothers-09" border="0" width="400" heigth="800"></a>
 
