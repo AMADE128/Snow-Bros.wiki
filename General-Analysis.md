@@ -78,15 +78,6 @@ PCB stands for Printed Circuit Board
 
 *PCB*
 
-### Monitor
-
-* **Display**: 8 by 6 inches
-* **Orientation**: horizontal
-* **Color**: CRT*
-* **Video resolution**: standard raster** (256 x 224 pixels) 
-* **Refreshing rate**: 57,5 Hz
-* **Colors**: 256
-
 ### Controls
 
 * **Type**: 8-way
@@ -95,6 +86,15 @@ PCB stands for Printed Circuit Board
 <a href="https://ibb.co/YpYkN21"><img src="https://i.ibb.co/86T5mMf/contoler.png" alt="contoler" border="0" /></a>## 
 
 *controller*
+
+### Monitor
+
+* **Display**: 8 by 6 inches
+* **Orientation**: horizontal
+* **Color**: CRT*
+* **Video resolution**: standard raster** (256 x 224 pixels) 
+* **Refreshing rate**: 57,5 Hz
+* **Colors**: 256
 
 **Cabinet style**:upright / standard
 
