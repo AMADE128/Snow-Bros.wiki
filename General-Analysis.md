@@ -96,7 +96,7 @@ PCB stands for Printed Circuit Board
 * **Refreshing rate**: 57,5 Hz
 * **Colors**: 256
 
-**Cabinet style**:upright / standard
+**Cabinet style**: upright / standard
 
 <a href="https://ibb.co/4fh8VCs"><img src="https://i.ibb.co/MhFcCK8/grafica-ploteo-completo-para-arcade-snow-bros-D-NQ-NP-674268-MLA31509927656-072019-F.jpg" alt="grafica-ploteo-completo-para-arcade-snow-bros-D-NQ-NP-674268-MLA31509927656-072019-F" border="0" width = "200" heigth = "400" /></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/LYdpFwM/snowbros.png" alt="snowbros" border="0" width = "208" heigth = "410" /></a>
