@@ -2,7 +2,7 @@
 
 <a href="https://ibb.co/zrPpK6K"><img src="https://i.ibb.co/FK82GHG/Whats-App-Image-2020-03-02-at-20-15-38.jpg" alt="Whats-App-Image-2020-03-02-at-20-15-38" border="0"></a>
 
-*Aprending Team logo*
+*Aprending Team Members*
 
 <br />
 
