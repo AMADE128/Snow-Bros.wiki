@@ -65,20 +65,35 @@ On some screens, when cleaning the level, a special icon appears. when you take 
 The enemies appear in crescent order, making the first ones easy to dodge with predictable moves and the lasts ones with less predictable moves and special abilities.
 All the enemies in the game (except the bosses) are described here:
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/PxwVVWK/Demonio-1.png" alt="Demonio-1" border="0"></a>
 
 Red Demon: The first to appear, only move between platforms, slowly and predictably (first appear: level 1).
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8jYKgWZ/mono.png" alt="mono" border="0"></a>
+
 Yellow Troll: Faster than the red demons, they differ only by the ability to jump between platforms through them (first appear: level 2.)
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/pb9Xds0/Rana.png" alt="Rana" border="0"></a>
 
 Frog: They move from left to right, when they stop, they throw a fireball that crosses the entire screen (first appear: level 3).
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cvvJBcG/brujo-barbiazul.png" alt="brujo-barbiazul" border="0"></a>
+
 Sorcerer: They are fast and unpredictable, they turn into a whirlwind of fire that cannot be destroyed, throwing fire daggers and moving around the screen (first appear: level 17).
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KKvVXRk/Mono-2.png" alt="Mono-2" border="0"></a>
 
 White Troll: Faster than the yellow ones, they throw incendiary bombs that leave fire in the area, making it difficult to create snowballs (first appear: level 31)
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/qnqT3RN/murcielago-azul.png" alt="murcielago-azul" border="0"></a>
+
 Blue bat: They move freely diagonally, but are vulnerable in full flight (first appear: level 42).
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/fkGfv83/luchador-de-sumo.png" alt="luchador-de-sumo" border="0"></a>
+
 Sumo wrestler: It is placed on the upper platform throwing fireballs, 4 for each batch. It only moves from side to side of the platform it is on (first appear: level 24).
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/P1FqgkX/Pumkin.png" alt="Pumkin" border="0"></a>
 
 Flying pumpkin: Appears when it takes a long time to finish a level. It is indestructible, it can only be slowed with the balls and its power grows as more time passes, generating ghosts that are also indestructible (first appear: every level where the player takes too long).
 
