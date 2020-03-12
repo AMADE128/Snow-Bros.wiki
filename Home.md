@@ -20,7 +20,7 @@
 * Side role: Management
 * **Denisdrk6** (https://github.com/Denisdrk6)
 
-**Marc Ruiz**
+**Marc Pavon**
 
 * Main role: design
 * Side role: Q&A
