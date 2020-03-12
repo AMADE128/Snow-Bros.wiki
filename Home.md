@@ -2,9 +2,9 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/ZW1f9GZ/logo-1.png" alt="logo-1" border="0" /></a>
 
-<br />
-
 *Aprending Team Logo*
+
+<br />
 
 <a href="https://ibb.co/zrPpK6K"><img src="https://i.ibb.co/FK82GHG/Whats-App-Image-2020-03-02-at-20-15-38.jpg" alt="Whats-App-Image-2020-03-02-at-20-15-38" border="0"></a>
 
