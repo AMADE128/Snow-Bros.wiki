@@ -6,6 +6,7 @@
 ## **Music**
 
 ### Menus
+[Click here to see Menus files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/Music/Menus)
 - Starting a game
   #032 Start <br />
  - Game Over Screen
@@ -13,6 +14,7 @@
  - Final Cutscene
  #047 Yoh<br />
 ### Stages
+[Click here to see Stages files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/Music/Stages)
  - Stages 1 and 3
  #035 Yukidama-Ondo <br />
  - Stages 2 and 4
@@ -20,6 +22,7 @@
  - Stage 5 
  #039 Dosukoi-Snow<br />
 ### Bosses
+[Click here to see Bosses files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/Music/Bosses)
  - Boss intro 
   #033 Boss intro <br />
  - Boss Music
@@ -27,25 +30,27 @@
  - Final Boss
  #044 Boss de Ska<br />
 ### Others
+[Click here to see Others files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/Music/Others)
  - Bonus enemies (SNOW)
  #045 Henshoku<br />
 -  Not in the actual game
  #034 Unused <br />
 
-[Cilck here to see the files](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Audio/Music)
-
 ## **SFX**
 
 ### Menus
+[Click here to see Menus files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/SFX/Menus)
 - Insert coin: #001 <br />
 - Continue: #002 <br />
 ### Player
+[Click here to see Player files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/SFX/Player)
 - Death animation: #007 <br />
 - Snow bros spawn: #010 <br />
 - Player attack: #028 <br />
 - Level transition: #029 <br />
 - Player jump: #031 <br />
 ### Enemies and bosses
+[Click here to see Enemies and Bosses files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/SFX/Enemies%20and%20bosses)
 - Enemy dies by a snowball : #012 <br />
 - First boss sound 1: #003 <br />
 - Third boss sound: #004 <br />
@@ -55,10 +60,10 @@
 - Boss taking damage : #027 <br />
 - Final boss sound: #013 <br />
 ### Others
+[Click here to see Others files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/SFX/Others)
 - : #008 <br />
 - Snowball bouncing: #009 <br />
 - Item: #011 <br />
 - Snowball hitting wall 1: #016 <br />
 - Snowball hitting wall 2: #017<br />
 
-[Cilck here to see the files](https://github.com/AMADE128/Projecte-I/tree/master/Assets/Audio/SFX)
