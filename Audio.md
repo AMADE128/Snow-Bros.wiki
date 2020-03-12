@@ -49,7 +49,7 @@
 - Player attack: #028 <br />
 - Level transition: #029 <br />
 - Player jump: #031 <br />
-### Enemies and bosses
+### Enemies and Bosses
 [Click here to see Enemies and Bosses files](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Audio/SFX/Enemies%20and%20bosses)
 - Enemy dies by a snowball : #012 <br />
 - First boss sound 1: #003 <br />
