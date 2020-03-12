@@ -65,6 +65,7 @@ On some screens, when cleaning the level, a special icon appears. when you take 
 The enemies appear in crescent order, making the first ones easy to dodge with predictable moves and the lasts ones with less predictable moves and special abilities.
 All the enemies in the game (except the bosses) are described here:
 
+
 Red Demon: The first to appear, only move between platforms, slowly and predictably (first appear: level 1).
 
 Yellow Troll: Faster than the red demons, they differ only by the ability to jump between platforms through them (first appear: level 2.)
@@ -85,14 +86,19 @@ Flying pumpkin: Appears when it takes a long time to finish a level. It is indes
 
 Every tenth level there’s a boss, making it a total of 5:
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/n3yGtzh/boss-1.jpg" alt="boss-1" border="0"></a>
 Level 10: This type of blue gremlin is the easiest one of the bosses. He’s always in the right part of the screen, jumping from the floor from one platform, throwing balls towards us, when they hit the screen, a mini-version of the boss will run towards us. We can turn them into snowballs and send them back to the boss. The boss last 6 snowballs.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/3NyMs0Z/revsnowbrosboss2.gif" alt="revsnowbrosboss2" border="0"></a>
 Level 20: This boss is in the middle of the screen, throwing bombs that go freely and, after a few seconds, enters in a fury stage, coming towards us. We can send them back to the boss. This boss last 7 snowballs.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/XYPQ48h/boss-3.png" alt="boss-3" border="0"></a>
 Level 30: The 2 birds fly freely for all the screen, throwing eggs that, when they hit the ground, they turn into chicks that run across the screen. Each one of the bosses need 3 snowballs to be taken  down.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/nQYCh6f/revsnowbrosboss4.gif" alt="revsnowbrosboss4" border="0"></a>
 Level 40: This 2 ogres throw fireballs with his own life, chasing us all around the level. Additionally, there will be enemies falling from the top of the screen, making it harder. Each one of them lasts 7 snowballs, a total of 14.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/C9TJ1zk/revsnowbrosboss5.gif" alt="revsnowbrosboss5" border="0"></a>
 Level 50: In this level we can find 2 heads in each side of the screen, and the 2 princess tied in the top of the screen, where a few spikes are placed. The 2 heads throw bubbles along the screen, which contains power-ups, fireballs, enemies,... When they hit the spikes, they drop what’s inside on the floor. If the bubble is empty, we can be dragged inside and damaging us with the spikes if we don’t get free on time. We have to turn the enemies into snowballs and send them back, lasting 10 hits. The hardest part of this is the reduced space we have, counting that most of the time we’ll have fire on the screen and the spikes descend with the time.
 
 ### **Collision Layout**
