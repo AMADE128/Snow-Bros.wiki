@@ -36,8 +36,19 @@ In the ending, after the brothers slay the boss, the 2 princess are rescued by t
 ## **Level Analysis**
 
 <a href="https://ibb.co/njqRXDZ"><img src="https://i.ibb.co/zZWN3Sj/lvl1.png" alt="lvl1" border="0"></a>
+<a href="https://ibb.co/BLWJ084"><img src="https://i.ibb.co/R2rKRLh/lvl2.png" alt="lvl2" border="0"></a>
+<a href="https://ibb.co/Bfdz4tX"><img src="https://i.ibb.co/CwN1Jzk/lvl3.png" alt="lvl3" border="0"></a>
+<a href="https://ibb.co/PQpDdrn"><img src="https://i.ibb.co/wsHcfdX/lvl4.png" alt="lvl4" border="0"></a>
+<a href="https://ibb.co/KL5VLFC"><img src="https://i.ibb.co/ZYfcYWy/lvl5.png" alt="lvl5" border="0"></a>
+<a href="https://ibb.co/BZRZ2Cd"><img src="https://i.ibb.co/vP8P4jg/lvl6.png" alt="lvl6" border="0"></a>
+<a href="https://ibb.co/wwkHqP4"><img src="https://i.ibb.co/k97nTwX/lvl7.png" alt="lvl7" border="0"></a>
+<a href="https://ibb.co/t4XyFjC"><img src="https://i.ibb.co/R9yLdrH/lvl8.png" alt="lvl8" border="0"></a>
+<a href="https://ibb.co/MpVbPxh"><img src="https://i.ibb.co/K7qYVpG/lvl9.png" alt="lvl9" border="0"></a>
+<a href="https://ibb.co/1zj1zFG"><img src="https://i.ibb.co/MBQrBFk/lvl10.png" alt="lvl10" border="0"></a>
 
 The level structure for the game is similar every 10 levels. The platforms change position every level, but the enemies remain mostly the same. In every tenth level there’s a boss  with unique mechanics, after defeating him, it changes the environment and you start a ‘new’ pack of levels.
+
+We can see how the first levels of the game works: the introduce a number of enemies in certain positions, most of the times simetrical, and on the next levels you can find some kind of enemies. We can see that level 1 only has 1 type of enemy, on level 2 introducing another one, on level 3 another... Then you have a few levels with some distribution of this 3, and in the tenth level, you find the first boss fight.
 
 The difficulty in the game is mostly based in the type of enemies that spawn in the screen. The number of them isn’t that important, cause some enemies are still easy in groups, but others can be a nightmare. Also, the distribution of the platforms is part of the challenge, sometimes there are platforms you can’t reach if you’re not up on an snowball. The items are specific and you found one of this every 2 or 3 levels. Also, there’s a chance of spawning an event, that can grant you an extra life for your adventure. The types of boost are explained here:
 
