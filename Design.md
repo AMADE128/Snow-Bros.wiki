@@ -35,6 +35,8 @@ In the ending, after the brothers slay the boss, the 2 princess are rescued by t
 
 ## **Level Analysis**
 
+<a href="https://ibb.co/njqRXDZ"><img src="https://i.ibb.co/zZWN3Sj/lvl1.png" alt="lvl1" border="0"></a>
+
 The level structure for the game is similar every 10 levels. The platforms change position every level, but the enemies remain mostly the same. In every tenth level there’s a boss  with unique mechanics, after defeating him, it changes the environment and you start a ‘new’ pack of levels.
 
 The difficulty in the game is mostly based in the type of enemies that spawn in the screen. The number of them isn’t that important, cause some enemies are still easy in groups, but others can be a nightmare. Also, the distribution of the platforms is part of the challenge, sometimes there are platforms you can’t reach if you’re not up on an snowball. The items are specific and you found one of this every 2 or 3 levels. Also, there’s a chance of spawning an event, that can grant you an extra life for your adventure. The types of boost are explained here:
@@ -102,18 +104,22 @@ Flying pumpkin: Appears when it takes a long time to finish a level. It is indes
 Every tenth level there’s a boss, making it a total of 5:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/n3yGtzh/boss-1.jpg" alt="boss-1" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8dzs8bv/miniboss-1.png" alt="miniboss-1" border="0"></a>
 
 Level 10: This type of blue gremlin is the easiest one of the bosses. He’s always in the right part of the screen, jumping from the floor from one platform, throwing balls towards us, when they hit the screen, a mini-version of the boss will run towards us. We can turn them into snowballs and send them back to the boss. The boss last 6 snowballs.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/3NyMs0Z/revsnowbrosboss2.gif" alt="revsnowbrosboss2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/87qZySM/miniboss-2.png" alt="miniboss-2" border="0"></a>
 
 Level 20: This boss is in the middle of the screen, throwing bombs that go freely and, after a few seconds, enters in a fury stage, coming towards us. We can send them back to the boss. This boss last 7 snowballs.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/XYPQ48h/boss-3.png" alt="boss-3" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Wcr0vRk/miniboss-3.png" alt="miniboss-3" border="0"></a>
 
 Level 30: The 2 birds fly freely for all the screen, throwing eggs that, when they hit the ground, they turn into chicks that run across the screen. Each one of the bosses need 3 snowballs to be taken  down.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/nQYCh6f/revsnowbrosboss4.gif" alt="revsnowbrosboss4" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KWWGBmd/narizotas-rojo.png" alt="narizotas-rojo" border="0"></a>
 
 Level 40: This 2 ogres throw fireballs with his own life, chasing us all around the level. Additionally, there will be enemies falling from the top of the screen, making it harder. Each one of them lasts 7 snowballs, a total of 14.
 
