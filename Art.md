@@ -53,11 +53,11 @@ The aesthetics of the levels change every ten:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/XtVG3SP/Snowbros.jpg" alt="Snowbros" border="0" /></a>
 
+[Level 1-10 sprites](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Sprites/Maps)
+
 **11-20**: These levels are much more colorful. The aesthetic seems to be from India, with many patterns of different shapes and colors.
 
 <a href="https://ibb.co/PzHVgCz"><img src="https://i.ibb.co/4gr0pNg/snow-brothers-09.png" alt="snow-brothers-09" border="0" width="400" heigth="800"></a>
-
-[Level 1-10 sprites](https://github.com/AMADE128/Snow-Bros/tree/master/Assets/Sprites/Maps)
 
 **21-30**: Here you are inside an industrial zone, a factory with chains and tubes with eyes on the sides.
 
