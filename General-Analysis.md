@@ -168,7 +168,7 @@ The game included three new playable characters but excluded the original brothe
 
 *Snow Bros 2 footage*
 
-Lastly, a fake new sequel called Snow Bros 3: Magical Adventure appeared on 2002 and got quite popular. This game changed the snow brothers for elfs and the snowballs for soccer balls.
+Lastly, a fake new sequel called Snow Bros 3: Magical Adventure appeared on 2002 and got quite popular. This game changed the snow brothers for elves and the snowballs for soccer balls.
 
 <a href="https://ibb.co/bXQz3Fs"><img src="https://i.ibb.co/YhPpWXc/snow-bros-3-2.png" alt="snow-bros-3-2" border="0" width = "400" heigth = "400" /></a>
 
