@@ -104,9 +104,9 @@ PCB stands for Printed Circuit Board
 
 *Cabinet*
 
-* *CRT: the device that mixes RGB colors and then assigns them to the different squares created by the raster resolution*
+* **CRT: the device that mixes RGB colors and then assigns them to the different squares created by the raster resolution*
 
-* **When talking about the resolution, the Snow Bros machine’s monitor uses a raster resolution, meaning that the entire display is divided into small squares, with only one color each, that contain various pixels. This is used to facilitate other components of the machine to refresh the display faster. We also have to consider that arcade machines work with lines (that contain the squares) that display the graphics. In the Snow Bros machine, the amount of lines is likely 262, being the most basic resolution on arcade machines. Moreover, out of all these lines only 224 are actually displaying data while the other 38 are blanking due to the buffering time of the CRT. On further information the lines refresh from 50 to 60 times every second (about 15720 lines per second) to try and simulate movement as precisely as possible.*
+* ***When talking about the resolution, the Snow Bros machine’s monitor uses a raster resolution, meaning that the entire display is divided into small squares, with only one color each, that contain various pixels. This is used to facilitate other components of the machine to refresh the display faster. We also have to consider that arcade machines work with lines (that contain the squares) that display the graphics. In the Snow Bros machine, the amount of lines is likely 262, being the most basic resolution on arcade machines. Moreover, out of all these lines only 224 are actually displaying data while the other 38 are blanking due to the buffering time of the CRT. On further information the lines refresh from 50 to 60 times every second (about 15720 lines per second) to try and simulate movement as precisely as possible.*
 
 
 ## History of the Game
